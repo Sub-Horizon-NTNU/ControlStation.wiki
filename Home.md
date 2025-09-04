@@ -2,7 +2,7 @@
 
 ## Structure of the application
 <div align="center">
-![ControlApplicationSystem drawio](https://github.com/user-attachments/assets/76221388-3a2c-4f97-b436-a55872ce0244)
+![ControlApplicationSystem drawio](https://github.com/user-attachments/assets/46b2854e-771b-40da-ba18-117c930aeceb)
 </div>
 
 ## Table of contents
