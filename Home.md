@@ -1,6 +1,6 @@
 # Control Systems Application
 
-The Application that is to be developed is a modular visualization and communication application that is to interact with a ROV or boat, by visualizing their systems and being able to interact with their systems. It is to be modular in the sense that depending on the occasion, we only want to see camera visual module, instrument module and filter module, where we can turn choose to see all three or just one. The application needs to be able to handle the scalability and positioning of multiple modules dynamically depending on how many modules are turned on or are to be visible.
+The Application that is to be developed is a modular visualization and communication application that is to interact with a ROV or boat, by visualizing their systems and being able to interact with their systems. It is to be modular in the sense that depending on the occasion, we only want to see camera visual module, instrument module and filter module, where we can turn choose to see all three or just one. The application needs to be able to handle the scalability and positioning of multiple modules dynamically depending on how many modules are turned on or are to be visible. To handle this we also have to be able to create multimodules, which are modules comprised of multiple modules.
 
 ## Structure of the application
 
