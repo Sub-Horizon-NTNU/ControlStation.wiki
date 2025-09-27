@@ -1,6 +1,6 @@
 # Control Systems Application
 
-The Application that is to be developed is a visualization and communication application that is to interact with a ROV or boat, by visualizing their systems and being able to interact with their systems. The project needs to be able to have room to be continuously developed with more features depending on what is needed by the ROV/Boat systems. Therefore the application needs to follow code quality guidelines to maintain ease of maintenance.
+The Application that is to be developed is a visualization and communication application that is to interact with a ROV or boat, by visualizing their systems and being able to interact with their systems. The project needs to be able to have room to be continuously developed with more features depending on what is needed by the ROV/Boat systems. Therefore the application needs to follow code quality guidelines to maintain ease of maintenance and be designed in a way to allow for more features.
 
 ## Structure of the application
 
