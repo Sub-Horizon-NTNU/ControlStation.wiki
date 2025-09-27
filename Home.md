@@ -8,6 +8,6 @@ The Architecture for the project is a classic client-server model where the ROV/
 The systems communicate with each-other through wifi/ethernet.
 
 <div align="center" width="682px" height="882px">
-<img src="/home/martin/Downloads/ControlApplicationSystem.drawio(1).svg" width="682" height="882"/>
+<img src="file:///home/martin/Downloads/ControlApplicationSystem.drawio(1).svg" width="682" height="882"/>
 </div>
 ## Table of contents
