@@ -1,6 +1,6 @@
-# HovedVinduer
+# Main Windows
 ## IntroScreen
 * Skal kunne velge mellom Båt og ROV
 ## Loading Screen
-## Hovedvindu BÅT
-## HovedVindu ROV
+## Main View BÅT
+## Main View ROV
