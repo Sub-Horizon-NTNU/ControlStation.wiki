@@ -3,7 +3,7 @@
 * Choice between boat and rov
 ![Frame 1](https://github.com/user-attachments/assets/00f544bd-3269-4f4b-a2d2-ad2302444822)
 ## Loading Screen
-## Main View BÅT/ROV
+## Main View BÅT
 ### Feed
 *ability to switch from base feed to multicam feed
 #### Multicam
@@ -30,4 +30,5 @@
 * Ie whether in autonomous mode or free roam mode.
 ### Connection status
 ### ROV MINI window
+## Main View ROV
 
