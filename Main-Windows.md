@@ -1,6 +1,7 @@
 # Main Windows
 ## IntroScreen
 * Choice between boat and rov
+* Choice between Boat control and func window user
 ![Frame 1](https://github.com/user-attachments/assets/00f544bd-3269-4f4b-a2d2-ad2302444822)
 ## Loading Screen
 ## Main View BÅT
