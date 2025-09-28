@@ -1,6 +1,6 @@
 # Main Windows
 ## IntroScreen
-* Skal kunne velge mellom Båt og ROV
+* Choice between boat and rov
 ![Frame 1](https://github.com/user-attachments/assets/00f544bd-3269-4f4b-a2d2-ad2302444822)
 ## Loading Screen
 ## Main View BÅT
