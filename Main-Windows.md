@@ -1,5 +1,5 @@
 
-## IntroScreen
+## Landing Screen
 * Choice between boat and rov
 * Choice between Boat/ROV control and func window user
 ![Frame 1](https://github.com/user-attachments/assets/00f544bd-3269-4f4b-a2d2-ad2302444822)
