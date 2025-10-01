@@ -5,6 +5,7 @@
 ![Frame 1](https://github.com/user-attachments/assets/00f544bd-3269-4f4b-a2d2-ad2302444822)
 ## Loading Screen
 ## Main View BÅT
+![1000000746](https://github.com/user-attachments/assets/1d626be6-456b-4630-b18a-4f41004b69dd)
 ### Feed
 *ability to switch from base feed to multicam feed
 #### Multicam
