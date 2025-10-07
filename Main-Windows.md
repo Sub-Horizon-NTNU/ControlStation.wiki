@@ -20,9 +20,11 @@
 ### Controller input
 * Should show inputs by showing a virtual controller
 ### Instruments
+#### Compass
 #### Ballast
-#### Rotations Pitch, Roll, jaw
+#### Rotations of boat Pitch, Roll, jaw
 #### Speedometer
+#### Accelerometer
 #### Batteries status
 * Shows each battery individually or as units.
 #### Pressure of pipes
