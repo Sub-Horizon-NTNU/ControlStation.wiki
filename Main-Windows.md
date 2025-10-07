@@ -19,6 +19,7 @@
 * Direction of ocean currents
 #### Base boat
 <img width="880" height="698" alt="Skjermbilde 2025-10-07 172651" src="https://github.com/user-attachments/assets/e61047c4-e510-4b2d-a27f-8f27726bf363" />
+
 #### Option 1
 
 #### Option 2
